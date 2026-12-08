@@ -1,0 +1,1 @@
+Here are updated versions of the metagenomics pipelines to allow compatibility with slurm. See the lab wiki for a run tutorial [Running nextlfow pipelines with slurm](https://github.com/Gibbons-Lab/wiki/wiki/Running-nextflow-pipelines-with-slurm)
